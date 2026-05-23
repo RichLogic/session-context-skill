@@ -71,9 +71,38 @@ The installer does not overwrite existing context files. If a local instruction
 file already exists, it appends a short `Local session context` section only if
 that section is not already present.
 
-## Use
+## Use With Slash
 
-In Codex or Claude Code:
+In Codex, open the slash palette with `/` and select the `session-context`
+skill. After selecting it, provide the mode you want:
+
+```text
+/session-context init mode
+```
+
+```text
+/session-context new session read mode
+```
+
+```text
+/session-context summary/update mode
+```
+
+```text
+/session-context repair mode
+```
+
+Claude Code also resolves skills by slash name, so the same pattern works
+there when the project skill is installed:
+
+```text
+/session-context init mode
+```
+
+## Use With Plain Text
+
+If slash completion is unavailable or the current session has not refreshed its
+skill index yet, use plain text:
 
 ```text
 Use session-context init mode.
@@ -90,6 +119,10 @@ Use session-context summary/update mode.
 ```text
 Use session-context repair mode.
 ```
+
+After installing into an already-open Codex or Claude Code session, start a new
+session or refresh the tool's skill list if `/session-context` does not appear
+immediately.
 
 ## Safety
 
