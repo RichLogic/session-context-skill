@@ -1,0 +1,11 @@
+{
+  "name": "session-context",
+  "description": "Initialize, read, summarize, and update local private AI memory, state, session logs, and handoff files.",
+  "version": "0.1.0",
+  "author": {
+    "name": "RichLogic",
+    "email": "richlogic@163.com",
+    "url": "https://github.com/RichLogic"
+  },
+  "homepage": "https://github.com/RichLogic/session-context-skill"
+}

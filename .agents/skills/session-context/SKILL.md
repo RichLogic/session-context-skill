@@ -62,10 +62,14 @@ Use when the user asks to initialize memory, create the context system, or set u
     * .ai/STATE.md
     * .ai/HANDOFF.md
     * .ai/SESSION_LOG.md
-3. If this is a Git repository, ensure these files are ignored locally via .git/info/exclude.
-4. Do not modify business code.
-5. Do not add ADR, traceability, requirements, or testing files.
-6. Fill templates conservatively. Use Unknown when unsure.
+3. Create AGENTS.override.md and CLAUDE.local.md if missing, using minimal local context instructions.
+4. If AGENTS.override.md or CLAUDE.local.md already exists, do not overwrite it. Append only a short "Local session context" section if it is missing.
+5. If this is a Git repository, ensure local context files are ignored locally via .git/info/exclude.
+6. If this skill was installed by a native plugin command, do not copy the skill into the workspace by default.
+7. Only create project-local skill copies under .agents/skills/session-context/ or .claude/skills/session-context/ if the user explicitly asks for project-local copies.
+8. Do not modify business code.
+9. Do not add ADR, traceability, requirements, or testing files.
+10. Fill templates conservatively. Use Unknown when unsure.
 
 ### Output
 

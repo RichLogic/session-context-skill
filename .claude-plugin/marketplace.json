@@ -1,0 +1,31 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "session-context-skill",
+  "description": "Local private AI context skill for memory, state, session logs, and handoff.",
+  "owner": {
+    "name": "RichLogic",
+    "email": "richlogic@163.com",
+    "url": "https://github.com/RichLogic"
+  },
+  "plugins": [
+    {
+      "name": "session-context",
+      "description": "Initialize, read, summarize, and update local private AI memory, state, session logs, and handoff files.",
+      "author": {
+        "name": "RichLogic",
+        "email": "richlogic@163.com",
+        "url": "https://github.com/RichLogic"
+      },
+      "source": "./plugins/session-context",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "ai-context",
+        "memory",
+        "state",
+        "handoff"
+      ],
+      "homepage": "https://github.com/RichLogic/session-context-skill"
+    }
+  ]
+}

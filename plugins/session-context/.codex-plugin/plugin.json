@@ -1,0 +1,40 @@
+{
+  "name": "session-context",
+  "version": "0.1.0",
+  "description": "Maintain project-local private AI memory, state, session logs, and handoff files for Codex and Claude Code.",
+  "author": {
+    "name": "RichLogic",
+    "email": "richlogic@163.com",
+    "url": "https://github.com/RichLogic"
+  },
+  "homepage": "https://github.com/RichLogic/session-context-skill",
+  "repository": "https://github.com/RichLogic/session-context-skill",
+  "license": "UNLICENSED",
+  "keywords": [
+    "ai-context",
+    "memory",
+    "state",
+    "handoff",
+    "codex",
+    "claude-code"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Session Context",
+    "shortDescription": "Local AI memory, state, and handoff",
+    "longDescription": "Initialize and maintain project-local .ai context files for AI coding agents. The skill manages only memory, state, handoff, and session log files, and avoids business code, ADRs, requirements, traceability, tests, CI, and review workflows.",
+    "developerName": "RichLogic",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/RichLogic/session-context-skill",
+    "defaultPrompt": [
+      "Use session-context init mode.",
+      "Use session-context new session read mode.",
+      "Use session-context summary/update mode."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

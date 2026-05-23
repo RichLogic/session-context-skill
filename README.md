@@ -24,9 +24,34 @@ It does not manage:
 - issues;
 - development workflow policy.
 
-## What Gets Installed
+## Native Install
 
-Into a target workspace:
+You do not need to download this repository manually. Add this GitHub repository
+as a plugin marketplace, then install the `session-context` plugin from it.
+
+### Codex
+
+```bash
+codex plugin marketplace add RichLogic/session-context-skill
+codex plugin add session-context@session-context-skill
+```
+
+### Claude Code
+
+```bash
+claude plugin marketplace add RichLogic/session-context-skill
+claude plugin install --scope user session-context@session-context-skill
+```
+
+Use `--scope project` or `--scope local` instead of `--scope user` if you want
+the Claude Code plugin installed only for a project or local checkout.
+
+After native plugin installation, use `/session-context init mode` inside a
+target workspace to create the local private context files.
+
+## What Init Mode Creates
+
+Inside a target workspace:
 
 ```text
 .ai/
@@ -36,24 +61,21 @@ Into a target workspace:
   HANDOFF.md
   SESSION_LOG.md
 
-.agents/
-  skills/
-    session-context/
-      SKILL.md
-
-.claude/
-  skills/
-    session-context/
-      SKILL.md
-
 AGENTS.override.md
 CLAUDE.local.md
 ```
 
-If the target workspace is a Git repository, the installer appends local-only
-ignore rules to `.git/info/exclude`, not `.gitignore`.
+If the target workspace is a Git repository, init mode appends local-only ignore
+rules to `.git/info/exclude`, not `.gitignore`.
 
-## Install Into A Workspace
+Native plugin installation already provides the skill, so init mode does not
+copy `.agents/skills/session-context/` or `.claude/skills/session-context/` into
+the workspace unless you explicitly ask for project-local skill copies.
+
+## Optional Workspace Installer
+
+The repository also includes a shell installer for manual local setup. Native
+plugin installation is preferred for normal use.
 
 From this repository:
 
